@@ -1,1 +1,1 @@
-SuluProductBundle is a PIM-System for [[Sulu]]
+SuluProductBundle is a PIM-System for the [[CMF Sulu|https://github.com/sulu/sulu]]
