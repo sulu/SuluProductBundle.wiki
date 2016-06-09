@@ -3,5 +3,5 @@ SuluProductBundle is a PIM-System for the [[CMF Sulu|https://github.com/sulu/sul
 This bundle adds a new section to the sulu admin navigation:
 
 * Products
-   * Products (Used for product management)
-   * Attributes (Used for attribute management)
+   * [[Products]] (Used for product management)
+   * [[Attributes]] (Used for attribute management)
