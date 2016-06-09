@@ -1,1 +1,1 @@
-Welcome to the SuluProductBundle wiki!
+SuluProductBundle is a PIM-System for [[Sulu]]
