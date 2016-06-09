@@ -1,0 +1,1 @@
+Product attributes can be created under the admin navigation **Products -> Attributes**
